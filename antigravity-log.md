@@ -1,0 +1,13 @@
+# Antigravity Activity Log (Tony)
+
+Nhật ký tóm tắt hằng ngày các công việc, tiến độ code và học tập Tony đã làm trên **Antigravity** để đồng bộ ngược sang **Google Gemini** (qua GitHub Connector hoặc chat ghim `Antigravity Daily Log`).
+
+---
+
+## 2026-12-01
+- **Nạp & tổng hợp hồ sơ từ Google Gemini:** Đã đọc toàn bộ Saved Info, Bộ nhớ, 3 Gems, 42 Skills, 2 Notebooks, danh sách 334 cuộc trò chuyện và 23 đoạn chat trọng tâm (10 dự án code, lộ trình học UIT CITD, công việc Arena Multimedia & VDIT Solutions UK, định hướng PM/PO/DM).
+- **Thiết lập Global Rule trên Antigravity:** Tạo `~/.gemini/config/rules/tony-profile.md` (`trigger: always_on`) để mọi phiên làm việc sau tự động nhớ hồ sơ cá nhân, MSSV/lớp UIT và danh sách dự án.
+- **Tạo Private Repo backup trên GitHub:** Khởi tạo và push lên `https://github.com/lamthanhtn/tony-ai-profile.git` (gồm `tony-profile.md`, `tony_gemini_profile.md`, `antigravity-log.md`, và script `collect_antigravity_activity.py`).
+- **Thiết lập đồng bộ 2 chiều tự động (`Daily Gemini Profile Sync` — 16:00 hằng ngày giờ VN):**
+  - Chiều Gemini → Antigravity: Cập nhật thông tin mới từ Google Gemini vào global rule & GitHub.
+  - Chiều Antigravity → Gemini: Tự tổng hợp hoạt động 24h qua vào `antigravity-log.md` trên GitHub + gửi tóm tắt ngắn vào chat ghim `Antigravity Daily Log` trên Google Gemini.
