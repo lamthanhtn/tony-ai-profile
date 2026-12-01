@@ -11,9 +11,9 @@ Kho lưu trữ cá nhân dùng để backup và đồng bộ **2 chiều** hồ 
 
 ## Dùng trên Google Gemini (đọc lịch sử từ Antigravity)
 
-1. Mở [Google Gemini](https://gemini.google.com) (tài khoản đã bật **GitHub Connector**).
-2. Bấm `+` → chọn **GitHub** → đính kèm repo `lamthanhtn/tony-ai-profile` và hỏi Gemini đọc `tony-profile.md` + `antigravity-log.md`.
-3. Ngoài ra, routine 16:00 hằng ngày còn gửi 3–5 dòng tóm tắt vào đoạn chat ghim [**`Antigravity Daily Log`**](https://gemini.google.com/app/cb1ce2b3dacb8127) trên Gemini để Bộ nhớ (Memory) tự cập nhật.
+1. **Tự động hằng ngày (16:00):** Routine tự gửi tóm tắt mở đầu bằng *"Cập nhật và ghi nhớ giúp tôi tiến độ hôm nay (YYYY-MM-DD): ..."* vào đoạn chat ghim [**`Antigravity Daily Log`**](https://gemini.google.com/app/cb1ce2b3dacb8127) để giữ mạch ngữ cảnh và hỗ trợ Bộ nhớ (Memory).
+2. **Khi cần Gemini đọc lịch sử đầy đủ:** Kéo thả trực tiếp `tony-profile.md` và `antigravity-log.md` từ máy lên khung chat Gemini (do Gemini Web hiện chưa hỗ trợ đọc trực tiếp private repo GitHub).
+3. **Vai trò của repo GitHub này:** Lưu lịch sử version (Git history) và đồng bộ nhanh sang các máy khác như Mac Mini.
 
 ## Đồng bộ nhanh sang máy khác (ví dụ Mac Mini)
 
