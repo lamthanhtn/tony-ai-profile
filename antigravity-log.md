@@ -10,4 +10,4 @@ Nhật ký tóm tắt hằng ngày các công việc, tiến độ code và họ
 - **Tạo Private Repo backup trên GitHub:** Khởi tạo và push lên `https://github.com/lamthanhtn/tony-ai-profile.git` (gồm `tony-profile.md`, `tony_gemini_profile.md`, `antigravity-log.md`, và script `collect_antigravity_activity.py`).
 - **Thiết lập đồng bộ 2 chiều tự động (`Daily Gemini Profile Sync` — 16:00 hằng ngày giờ VN):**
   - Chiều Gemini → Antigravity: Cập nhật thông tin mới từ Google Gemini vào global rule & GitHub.
-  - Chiều Antigravity → Gemini: Tự tổng hợp hoạt động 24h qua vào `antigravity-log.md` trên GitHub + gửi tóm tắt ngắn vào chat ghim `Antigravity Daily Log` trên Google Gemini.
+  - Chiều Antigravity → Gemini & Google Docs: Tự tổng hợp hoạt động 24h qua vào `antigravity-log.md` trên GitHub, cập nhật Google Doc [**Tony AI Profile & Antigravity Log**](https://docs.google.com/document/d/1z8_rdrftYaUWkoR5YP2yRDVmPNE7bsjarmR7R0zGA30/edit) (để Gemini đọc trực tiếp qua `@Google Docs` / `@Google Drive`), và gửi tóm tắt mở đầu bằng câu lệnh ghi nhớ vào chat ghim `Antigravity Daily Log` trên Google Gemini.
