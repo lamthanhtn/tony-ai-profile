@@ -13,10 +13,10 @@
 | **Ngày sinh** | `09/09/1988` |
 | **Gia đình** | Vợ: **Đào Thị Ngọc Ánh (Jasmine)** (ThS Báo chí & Quản lý truyền thông USSH, làm tại Aptech Limited); Con gái: **Trần Lâm Ánh Minh (Clara)** (sinh `26/08/2025`); Mẹ (sinh năm 1960 - Canh Tý) |
 | **Nơi ở / Quê quán** | Chung cư khu Hoàng Mai / Định Công, Hà Nội (quê Quảng Bình) |
-| **Công việc hiện tại** | • **Arena Multimedia** (Ellipse Tower, Hà Đông): Marketing, truyền thông & hợp tác trường học B2B<br>• **VDIT Solutions (UK)**: Remote `15:30–24:00` (giờ VN), Technical Support & vận hành hệ thống EPOS<br>• Side work: SEO & nội dung cho 5 tiệm nails tại Anh |
-| **Định hướng sự nghiệp** | Chuyển hướng sang **IT Project Coordinator / Delivery Manager / Technical PM / Product Owner / Business Systems & IT Governance** (đang học *Google Project Manager*, có chứng chỉ *Google Ads Skillshop*) |
+| **Công việc hiện tại** | • **Arena Multimedia** (Ellipse Tower, Hà Đông; email `thanh.tnl@aprotrain.com`): Marketing, truyền thông & hợp tác trường học/đại học B2B (đang triển khai đề xuất hợp tác chiến lược **HYUTE – Aptech** với ĐH Sư phạm Kỹ thuật Hưng Yên sau buổi họp 01/12/2026 với TS. Vũ Hồng Sơn, theo mô hình Technical Know-How Sharing gồm các chương trình Aptech AI Tech & Arena AI Creative)<br>• **VDIT Solutions (UK)**: Remote `15:30–24:00` (giờ VN), Technical Support & vận hành hệ thống EPOS (thiết bị TeamViewer: `VDIT Tony`)<br>• Side work: SEO & nội dung cho 5 tiệm nails tại Anh; tìm hiểu mô hình cung cấp đồng phục B2B vốn nhỏ cho các khu công nghiệp tại Hải Dương & Quảng Bình |
+| **Định hướng sự nghiệp** | Chuyển hướng sang **IT Project Coordinator / Delivery Manager / Technical PM / Product Owner / Business Systems & IT Governance** (đang học *Google Project Manager*, có chứng chỉ *Google Ads Skillshop*: **AI-Powered Search Ads** & **Display Campaigns**) |
 | **Thiết bị & Dev Setup** | • MacBook Pro (Apple M5) + màn hình rời<br>• Mac Mini (dev local & SSH)<br>• SSD rời chạy VM Windows 11 & Kali Linux (UTM)<br>• VS Code (Remote SSH, Git, terminal), Xcode/clang, GitHub private repos |
-| **Sở thích / Thói quen** | Cơm tối kiểu Bắc nấu nhanh (<30 phút; không ăn cay, hải sản sống/tươi, bắp cải, cải chíp, cần tây); thích game cổ điển (Snake, Tetris), đố chữ 4 chữ cái, du lịch gia đình phù hợp lịch ngủ của Clara & ca làm chiều tối |
+| **Sở thích / Thói quen** | Cơm tối kiểu Bắc nấu nhanh (<30 phút; không ăn cay, hải sản sống/tươi, bắp cải, cải chíp, cần tây); thích game cổ điển (Snake, Tetris), đố chữ 4 chữ cái; hay đi cafe, quán ăn địa phương, nhà hàng ngoài trời, TTTM (**Aeon Mall Long Biên**); du lịch gia đình phù hợp lịch ngủ của Clara & ca làm chiều tối (trong nước: Ninh Bình, Đà Nẵng, Hội An, Quảng Bình, Ba Vì/Sơn Tây, Nha Trang, Huế, Đồng Hới, Thiên Cầm; quốc tế: Thái Lan, Ấn Độ, Trung Quốc; có lịch tự động trên Gemini tổng hợp sự kiện cuối tuần tại Hà Nội/bán kính 100–150 km vào Google Calendar) |
 
 ---
 
@@ -25,12 +25,13 @@
 - **Thông tin sinh viên:** MSSV `25730147` · Lớp `CN1.K2025.2.CNTT` *(trước đây từng tốt nghiệp Cử nhân CNTT tại ĐH Bách khoa Hà Nội – HUST)*.
 - **Ghi chú bài tập:** Khi làm bài tập C++ cần điền sẵn họ tên `Trần Nguyễn Lâm Thành`, ngày sinh `09/09/1988`, MSSV `25730147`, lớp `CN1.K2025.2.CNTT`.
 - **Lộ trình còn lại:** Còn **3 học kỳ** (HK5, HK6, HK7; tối đa 24 tín chỉ/học kỳ), chủ động chọn các môn tự chọn theo hướng **BA / DA / PM**.
+- **Lịch học cố định:** Cuối tuần gồm **tối Thứ 7 (`18:15–22:00`)** và **sáng Chủ Nhật (`08:00–11:45`)**, kèm các buổi tối trong tuần (ví dụ IT007).
 
 ### Các môn học & bài tập nổi bật
 | Môn học | Nội dung đang làm / đã trao đổi trên Gemini |
 | :--- | :--- |
 | **IE101 – Cơ sở hạ tầng CNTT** | Nhóm 02 (5 thành viên); báo cáo Google Docs về chứng chỉ HTTPS/SSL và khảo sát hạ tầng CNTT **Techcombank** (Lab 1 & Lab 2, đổi từ VDIT). |
-| **Quản lý thông tin** | Chuyển đổi ERD sang lược đồ quan hệ (CD) cho đề tài *Quản lý đề tài*; Lab 2 phân tích **macOS & Finder**. |
+| **IE103 – Quản lý thông tin** | Chuyển đổi ERD sang lược đồ quan hệ (CD) cho đề tài *Quản lý đề tài*; Lab 2 phân tích **macOS & Finder**. |
 | **IT007 – Hệ điều hành** | Lệnh Linux (`kill -l`), shell script `count.sh`, bài tập tiến trình C `fork()`, giải thuật vùng tranh chấp Peterson. |
 | **Lập Trình Hướng Đối Tượng (OOP)** | Môn 4 tín chỉ dùng C++ trên Visual Studio (GV: ThS. Sử Nhật...), Chương 00–07 (cấp phát động `cArray`, nạp chồng toán tử, kế thừa, đa hình). Đồ án nhóm **Tetris C++ trên Console** (Tony phụ trách nhánh đồ họa/âm thanh). |
 | **Cơ Sở Dữ Liệu** | Luyện trắc nghiệm ERD, đại số quan hệ, SQL (`LEFT JOIN`, `ALTER TABLE`), phụ thuộc hàm, khóa ứng viên, ràng buộc toàn vẹn. |
@@ -52,8 +53,9 @@
 | 6 | **EPOS Price List Importer** | Python (`epos_pricelist_importer.py`) -> Windows `.exe`, MS SQL Server | Import bảng giá Excel vào bảng `tbl_Product` cho khách EPOS VDIT, giữ nguyên `ProductCode` người dùng nhập và khớp tên cột phân biệt hoa thường. |
 | 7 | **Carrot Factory Tycoon** | Single-file HTML/JS (`carrot_factory_tycoon.html`) | Game idle *Xưởng Sơ Chế Cà Rốt*, auto-save `localStorage` mỗi 12 giây + mã shortcode đồng bộ đa thiết bị, thuê/sa thải nhân công & máy tự động. |
 | 8 | **AI TikTok IT Agents** | Google Apps Script (`Mã.gs`), Gemini API, Google Drive | Pipeline 4 AI agent tạo kịch bản Faceless TikTok chủ đề IT + voiceover AI lưu tự động lên Drive. |
-| 9 | **Pentest Lab & ESP32 Smart Home** | Kali ARM64 (UTM), Docker DVWA, Burp Suite · NodeMCU ESP32, Home Assistant + ESPHome | Lab luyện bảo mật web với DVWA/Burp; lên kế hoạch node Smart Home ESP32 (relay, DHT22/SHT31, IR, mmWave). |
+| 9 | **Pentest Lab & ESP32 Smart Home** | Kali ARM64 (UTM), Docker DVWA, Burp Suite Community · NodeMCU ESP32, Home Assistant + ESPHome | Lab luyện bảo mật web với DVWA/Burp; lên kế hoạch node Smart Home ESP32 (relay, DHT22/SHT31, IR, mmWave). |
 | 10 | **Stock Research** | VNDirect IPAS Market Data MCP (20 tools) | Tra cứu dữ liệu thị trường & báo cáo tài chính chứng khoán Việt Nam. |
+| 11 | **AI SMART STUDENT** | Web Quiz Game, Google Apps Script | Trò chơi trắc nghiệm *AI SMART STUDENT* tích hợp bảng xếp hạng (leaderboard) chạy bằng Google Apps Script. |
 
 ---
 
