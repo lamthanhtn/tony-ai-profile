@@ -11,3 +11,8 @@ Nhật ký tóm tắt hằng ngày các công việc, tiến độ code và họ
 - **Thiết lập đồng bộ 2 chiều tự động (`Daily Gemini Profile Sync` — 16:00 hằng ngày giờ VN):**
   - Chiều Gemini → Antigravity: Cập nhật thông tin mới từ Google Gemini vào global rule & GitHub.
   - Chiều Antigravity → Gemini & Google Docs: Tự tổng hợp hoạt động 24h qua vào `antigravity-log.md` trên GitHub, cập nhật Google Doc [**Tony AI Profile & Antigravity Log**](https://docs.google.com/document/d/1z8_rdrftYaUWkoR5YP2yRDVmPNE7bsjarmR7R0zGA30/edit) (để Gemini đọc trực tiếp qua `@Google Docs` / `@Google Drive`), và gửi tóm tắt mở đầu bằng câu lệnh ghi nhớ vào chat ghim `Antigravity Daily Log` trên Google Gemini.
+
+## 2026-12-07
+- **Mở rộng bộ công cụ & Skill trên Antigravity:** Cài đặt và kích hoạt 4 nhóm skill/plugin mới gồm **ComputerUse** (tự động hóa giao diện desktop), **ChatCut & ChatCut Desktop** (chỉnh sửa video, motion graphics, tạo tài nguyên media), **FireCrawl** (thu thập & trích xuất dữ liệu web) và **Composio** (kết nối ứng dụng bên ngoài).
+- **Cài đặt ChatCut Desktop cục bộ:** Hoàn tất cài đặt ứng dụng **ChatCut Desktop** trên máy và kết nối MCP server (`chatcut-desktop-mcp_chatcut_desktop`) để dựng video và motion graphics trực tiếp từ Antigravity.
+- **Chuẩn bị quy trình sáng tạo nội dung:** Chuẩn bị prompt mẫu tiếng Việt để kiểm tra kết nối ChatCut Desktop và triển khai 3 mảng chính (chỉnh sửa video, motion graphics, tạo tài nguyên hình ảnh/video/voiceover).

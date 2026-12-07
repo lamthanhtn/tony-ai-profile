@@ -24,7 +24,7 @@ description: "Tony's personal profile, UIT student details, work context, dev en
 - **Arena Multimedia (Ellipse Tower, Hà Đông):** Marketing, communications, and B2B school/university partnerships (`thanh.tnl@aprotrain.com`; e.g. HYUTE – Aptech Strategic Academic Partnership).
 - **VDIT Solutions (UK):** Remote `15:30–24:00` (VNT), technical support & EPOS operations.
 - **Side work:** Monthly SEO articles & graphics for 5 UK nail salons.
-- **Career transition:** Moving toward **IT Project Coordinator / Delivery Manager / Technical PM / Product Manager / Product Owner / Business Systems & IT Governance** (studying Google Project Manager; Google Ads Skillshop certified in AI-Powered Search Ads & Display Campaigns).
+- **Career transition:** Moving toward **Business Analyst (Senior BA) / IT Project Coordinator / Delivery Manager / Technical PM / Product Manager / Product Owner / Business Systems & IT Governance** (studying Google Project Manager; Google Ads Skillshop certified in AI-Powered Search Ads & Display Campaigns; actively exploring Senior BA opportunities such as VinFast Hanoi).
 
 ## Dev Environment
 - **Hardware:** MacBook Pro (Apple M5) + external monitor, Mac Mini (local dev & SSH), external SSD running Windows 11 and Kali Linux ARM64 VMs on UTM (plus Docker containers).
