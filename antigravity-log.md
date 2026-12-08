@@ -16,3 +16,8 @@ Nhật ký tóm tắt hằng ngày các công việc, tiến độ code và họ
 - **Mở rộng bộ công cụ & Skill trên Antigravity:** Cài đặt và kích hoạt 4 nhóm skill/plugin mới gồm **ComputerUse** (tự động hóa giao diện desktop), **ChatCut & ChatCut Desktop** (chỉnh sửa video, motion graphics, tạo tài nguyên media), **FireCrawl** (thu thập & trích xuất dữ liệu web) và **Composio** (kết nối ứng dụng bên ngoài).
 - **Cài đặt ChatCut Desktop cục bộ:** Hoàn tất cài đặt ứng dụng **ChatCut Desktop** trên máy và kết nối MCP server (`chatcut-desktop-mcp_chatcut_desktop`) để dựng video và motion graphics trực tiếp từ Antigravity.
 - **Chuẩn bị quy trình sáng tạo nội dung:** Chuẩn bị prompt mẫu tiếng Việt để kiểm tra kết nối ChatCut Desktop và triển khai 3 mảng chính (chỉnh sửa video, motion graphics, tạo tài nguyên hình ảnh/video/voiceover).
+
+## 2026-12-08
+- **Phát triển App Chi tiêu bản Android (`chitieu-mobile`):** Mở rộng dự án Chi tiêu (`lamthanhtn/chitieu`) sang nền tảng Android, hoàn tất thiết lập Android SDK trực tiếp trên Mac.
+- **Build thành công Release APK trên Mac:** Đóng gói thành công `app-release.apk` (36 MB, tích hợp sẵn Hermes JS bundle, bật tối ưu R8, hỗ trợ cả `arm64-v8a` và `armeabi-v7a`) sẵn sàng cài đặt thử nghiệm trên thiết bị Android.
+- **Tinh gọn công cụ trên Antigravity (gỡ ChatCut):** Quyết định gỡ bỏ hoàn toàn **ChatCut Desktop** khỏi macOS (`/Applications/ChatCut.app` và các thư mục Application Support/Caches/Preferences liên quan) cùng plugin/skill ChatCut khỏi Antigravity (giữ lại ComputerUse, FireCrawl và Composio).

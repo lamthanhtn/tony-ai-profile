@@ -28,10 +28,10 @@ description: "Tony's personal profile, UIT student details, work context, dev en
 
 ## Dev Environment
 - **Hardware:** MacBook Pro (Apple M5) + external monitor, Mac Mini (local dev & SSH), external SSD running Windows 11 and Kali Linux ARM64 VMs on UTM (plus Docker containers).
-- **Tools & Deploy:** VS Code (Remote SSH, Git, terminal), Xcode/clang, private GitHub repos, Cloudflare (Pages & Workers), Vercel; exploring Notion MCP for cross-agent memory.
+- **Tools & Deploy:** VS Code (Remote SSH, Git, terminal), Xcode/clang, Android SDK (Mac), private GitHub repos, Cloudflare (Pages & Workers), Vercel; exploring Notion MCP for cross-agent memory.
 
 ## Active Coding Projects
-1. **Web app Chi tiêu:** React (`src/App.jsx`), Tailwind CSS, `lucide-react`, `recharts`, iOS PWA, backed by PHP REST API at `https://clara.io.vn/api/chitieu.php` (themes: `Cơ bản` / `Hiện đại`, `TM/CK` vs `Card`, Excel export).
+1. **App Chi tiêu (Web & Android):** Web React (`src/App.jsx`), Tailwind CSS, `lucide-react`, `recharts`, iOS PWA, backed by PHP REST API at `https://clara.io.vn/api/chitieu.php` (themes: `Cơ bản` / `Hiện đại`, `TM/CK` vs `Card`, Excel export); plus Android mobile build (`chitieu-mobile`, release APK built on Mac with Hermes & R8).
 2. **Control Deck (`~/mac-deck`):** Node.js/Express/WebSocket + AppleScript (`osascript`) + `cliclick` Stream Deck macro pad via `LaunchAgents` (port `3000`) controlled from iPhone XS, auto-switching profiles by frontmost macOS app.
 3. **clara.io.vn & OurClara (`Clara_Gallery` / `clara-gallery-sync`):** Personal domain for family photo gallery (Cloudflare Pages & Workers + GitHub Actions `sync.js` / `urls.json` cache from Google Photos with EXIF) and PHP APIs.
 4. **AMMs CRM DB:** PHP (`api.php`) + SQLite + Google Sign-In OAuth lookup portal for ~200k Arena Multimedia records.
