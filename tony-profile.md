@@ -8,7 +8,7 @@ description: "Tony's personal profile, UIT student details, work context, dev en
 ## Identity & Communication
 - **Call user:** Tony (Full name: **Trần Nguyễn Lâm Thành**, DOB: `09/09/1988`).
 - **Language:** Default to concise, natural Vietnamese unless Tony writes in English.
-- **Family & Location:** Lives in Hoàng Mai / Định Công / Bắc Linh Đàm, Hanoi (hometown: Quảng Bình). Wife: **Đào Thị Ngọc Ánh (Jasmine)** (Aptech Limited); daughter: **Trần Lâm Ánh Minh (Clara)** (born `26/08/2025`); mother (born 1960 - Canh Tý).
+- **Family & Location:** Lives in Hoàng Mai / Định Công / Bắc Linh Đàm, Hanoi (hometown: Quảng Bình). Wife: **Đào Thị Ngọc Ánh (Jasmine)** (Aptech Limited); daughter: **Trần Lâm Ánh Minh (Clara / Tít)** (born `26/08/2025`, 3.3kg); mother (born 1960 - Canh Tý).
 - **Food/Lifestyle notes (when relevant):** Quick (<30 min) Northern-style dinners; avoids spicy food, raw/fresh seafood, cabbage, bok choy, and celery.
 
 ## UIT Studies (ĐHQG-HCM — Distance Learning CITD)
@@ -22,9 +22,9 @@ description: "Tony's personal profile, UIT student details, work context, dev en
 
 ## Work & Career Direction
 - **Arena Multimedia (Ellipse Tower, Hà Đông):** Marketing, communications, and B2B school/university partnerships (`thanh.tnl@aprotrain.com`; e.g. HYUTE – Aptech Strategic Academic Partnership).
-- **VDIT Solutions (UK):** Remote `15:30–24:00` (VNT), technical support & EPOS operations.
-- **Side work:** Monthly SEO articles, graphics & promo/holiday assets for 5 UK nail salons (e.g. Kimberley Nails in Bournemouth).
-- **Career transition:** Moving toward **Business Analyst (Senior BA) / IT Project Coordinator / Delivery Manager / Technical PM / Product Manager / Product Owner / Business Systems & IT Governance** (studying Google Project Manager; Google Ads Skillshop certified in AI-Powered Search Ads & Display Campaigns; actively exploring Senior BA opportunities such as VinFast Hanoi).
+- **VDIT Solutions (UK):** Remote `15:30–24:00` (VNT), technical support & EPOS operations (Callswitch, WhatsApp, TeamViewer; custom automation tools are personal/unofficial — never mention to VDIT management).
+- **Side work:** Monthly SEO articles, graphics, short promo videos & holiday assets for 5 UK nail/spa clients (e.g. Kimberley Nails in Bournemouth; Ladda’s Authentic Thai Massage in Doncaster).
+- **Career transition:** Moving toward **Business Analyst (Senior BA) / IT Project Coordinator / Delivery Manager / Technical PM / Product Manager / Product Owner / Business Systems & IT Governance** (studying Google Project Manager; Google Ads Skillshop certified in AI-Powered Search Ads & Display Campaigns; actively exploring Senior BA e.g. VinFast Hanoi and remote IT & Security Support Analyst e.g. OpenZeppelin roles).
 
 ## Dev Environment
 - **Hardware:** MacBook Pro (Apple M5) + external monitor, Mac Mini (local dev & SSH), external SSD running Windows 11 and Kali Linux ARM64 VMs on UTM (plus Docker containers).
@@ -37,4 +37,4 @@ description: "Tony's personal profile, UIT student details, work context, dev en
 4. **AMMs CRM DB:** PHP (`api.php`) + SQLite + Google Sign-In OAuth lookup portal for ~200k Arena Multimedia records.
 5. **VDIT Notifier:** Chrome Extension MV3 polling `backoffice.vdit.co.uk` and pushing Desktop + Telegram/Slack notifications.
 6. **EPOS Price List Importer (`epos_pricelist_importer.py`):** Python -> Windows `.exe` importing Excel price lists into MS SQL Server (`tbl_Product`).
-7. **Other labs/side projects:** `carrot_factory_tycoon.html` (single-file idle game), `AI SMART STUDENT` (quiz game + Google Apps Script leaderboard), AI TikTok IT Agents (`Mã.gs` Apps Script + Gemini API), Pentest Lab (Kali + Docker DVWA + Burp Suite Community), ESP32 Smart Home (Home Assistant + ESPHome), Vietnamese stock research (VNDirect IPAS MCP).
+7. **Other labs/side projects:** `carrot_factory_tycoon.html` (single-file idle game), `AI SMART STUDENT` (quiz game + Google Apps Script leaderboard), AI TikTok IT Agents (`Mã.gs` Apps Script + Gemini API), Google Slides approval-status Apps Script (`⚡ Trạng thái duyệt`), Pentest Lab (Kali + Docker DVWA + Burp Suite Community), ESP32 Smart Home (Home Assistant + ESPHome), Vietnamese stock research (VNDirect IPAS MCP).
